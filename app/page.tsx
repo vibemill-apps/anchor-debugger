@@ -28,7 +28,7 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-1050 text-slate-100 font-mono flex flex-col items-center p-4">
+    <div className="min-h-screen bg-slate-950 text-slate-100 font-mono flex flex-col items-center p-4">
       <Header />
       <div className="w-full max-w-6xl flex flex-col gap-4">
         <Controls
